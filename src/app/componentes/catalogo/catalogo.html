@@ -1,0 +1,8 @@
+@for (producto of productos; track $index) {
+<div class="producto">
+    <h2>{{ producto.nombre }}</h2>
+    <button [routerLink]="['./', producto.id]">Ver Detalle</button>
+</div>
+}
+
+<router-outlet></router-outlet>
